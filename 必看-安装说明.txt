@@ -1,0 +1,106 @@
+﻿PSV 开机提示 · 十二时段版
+安装说明（先看这个）
+
+
+════ 这是什么 ════
+
+把你 PSV 开机时那个癫痫警告画面，换成一段文字。
+而且什么时候开机，显示的话不一样：凌晨、早上、下午、半夜，各有各的。
+
+包里东西你不用全搞懂，照着下面四步做就行。
+
+
+════ 装之前先备份 ════
+
+用 VitaShell 把这两个文件拷到电脑上放着：
+    ur0:tai/custom_warning.suprx
+    ur0:tai/custom_warning.txt
+
+如果 ur0:tai 里本来就没有这两个文件，说明你没装过，这步跳过。
+
+（忘记备份也没事，"3-还原用"文件夹里放的就是原版，随时能还原回去。）
+
+
+════ 安装，一共四步 ════
+
+第 1 步
+打开"1-插件"文件夹，把里面的 custom_warning.suprx
+复制到 PSV 的 ur0:tai/ 里，遇到同名文件选覆盖。
+
+第 2 步
+打开"2-文案"文件夹，把里面的 custom_warning 整个文件夹
+复制到 PSV 的 ur0:tai/ 里。
+
+做完这两步，PSV 上应该是这样：
+    ur0:tai/custom_warning.suprx
+    ur0:tai/custom_warning/late.txt
+    ur0:tai/custom_warning/morning.txt
+    ur0:tai/custom_warning/noon.txt
+    ……一共 13 个 txt
+
+注意：是 custom_warning 这个文件夹整个放进去，
+不是把 13 个 txt 直接倒在 tai 里面。
+
+第 3 步
+用 VitaShell 打开 ur0:tai/config.txt，找到 [main] 这一段，
+确认下面有一行：
+    ur0:tai/custom_warning.suprx
+没有就加上。以前装过 CustomWarning 的，这行本来就有，不用动。
+
+第 4 步
+完整关机，再开机。开机就能看到新画面了。
+
+（改完不重启是不会变的。这几行字，系统只在开机那一刻读一次。）
+
+
+════ 开机看到的不是这个时段？ ════
+
+两个原因，第一个最常见：
+
+1. 你 PSV 的系统时间不对。
+   这个插件按北京时间算。PSV 的时钟有时候走的是 UTC（比北京时间慢 8 小时），
+   那下午五点开机，它会当成上午九点，给你显示上午那段。
+   去 设置 → 日期与时间 看一眼。
+
+2. 你没重启。开机文案只在开机那一刻读一次。
+
+
+════ 想改文案 ════
+
+直接改 ur0:tai/custom_warning/ 里的 txt，改完重启。
+每套 7 行左右，别加太多，行太多显示不全。
+
+重要：这些 txt 是 UTF-16 LE 编码。用记事本改完另存的时候，
+"编码"那一栏必须选 Unicode，选 UTF-8 就会变乱码。
+
+
+════ 想彻底还原 ════
+
+打开"3-还原用"文件夹：
+    custom_warning.suprx_原版  →  改名成 custom_warning.suprx，覆盖回 ur0:tai/
+    custom_warning.txt_原版    →  改名成 custom_warning.txt，覆盖回 ur0:tai/
+然后重启。
+
+
+════ 各时段对应 ════
+
+00、23      零点末班
+01–02       凌晨被按醒
+03–04       黎明前
+05–06       天亮
+07–08       清晨就绪
+09–10       上午潜伏
+11–12       正午
+13–14       午后刚醒
+15–16       下午茶
+17–18       黄昏下沉
+19–20       入夜
+21–22       守夜
+读不到时间  兜底一套
+
+
+════ 来源 ════
+
+基于 TheOfficialFloW 的 VitaTweaks / CustomWarning 改的。
+会编译的看"4-源码"，装了 vitasdk 跑 build.bat 就行。
+项目主页：https://github.com/Moyxi-Team/PSV-CustomWarning-12slot
