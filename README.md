@@ -85,7 +85,7 @@ AIGC:
 - `贴吧发布稿.md` — 在 GitHub 上阅读的 Markdown 版
 - `贴吧发布稿_纯文本.txt` — **复制到贴吧用这份**。已去掉全部 Markdown 标记（表格、加粗、代码块围栏），粘贴进去不会变形
 
-发行包（Release 里的 zip）按面向普通用户的方式重新组织了目录：
+发行包（Release 里的 zip）只放普通用户用得到的东西，按安装步骤命名：
 
 ```
 PSV-CustomWarning-十二时段版/
@@ -94,8 +94,9 @@ PSV-CustomWarning-十二时段版/
   1-插件/            custom_warning.suprx
   2-文案/            custom_warning/  ← 整个文件夹拖进 ur0:tai/
   3-还原用/          原版 suprx 与 txt
-  4-源码/            main_time.c、build.bat、exports.yml
 ```
+
+源码不进发行包，只在本仓库的 `src/` 与 `plugin/`、`texts/`、`source_backup/` 里提供。
 
 ## 来源
 
