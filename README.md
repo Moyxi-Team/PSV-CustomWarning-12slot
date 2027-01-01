@@ -1,3 +1,14 @@
+---
+AIGC:
+    Label: "1"
+    ContentProducer: 001191440300708461136T1XGW3
+    ProduceID: c3040d704551dfa25d47107616a7e32f_8ea0f33e05c911f2b8f452540038ca45
+    ReservedCode1: 8c+t+hiP93k7H2HW8PIvmyNcrqDxF6Vgx3CKis8ZDp+HvOBP0bQ/30icUo/iza7U0c7F2VZTA76yE6y6aQ/r708RTlZeQzRCBUz63YAsRxj6OPfs+lTkdiM5FOpJG9H6oceoOMUscvApeCxqsKKdNbM7E2/PWXNdsYIYbQERdG7Bg4+bi4amXQ7RsGM=
+    ContentPropagator: 001191440300708461136T1XGW3
+    PropagateID: c3040d704551dfa25d47107616a7e32f_8ea0f33e05c911f2b8f452540038ca45
+    ReservedCode2: 8c+t+hiP93k7H2HW8PIvmyNcrqDxF6Vgx3CKis8ZDp+HvOBP0bQ/30icUo/iza7U0c7F2VZTA76yE6y6aQ/r708RTlZeQzRCBUz63YAsRxj6OPfs+lTkdiM5FOpJG9H6oceoOMUscvApeCxqsKKdNbM7E2/PWXNdsYIYbQERdG7Bg4+bi4amXQ7RsGM=
+---
+
 # PSV CustomWarning · 十二时段开机提示
 
 把 PS Vita 开机时的癫痫警告画面，替换成随时间变化的自定义文字提示。
@@ -68,8 +79,27 @@
 - 单套 7–8 行，接近开机提示画面的行数上限，尚未在所有机型上验证是否完整显示；若出现截断，删掉一行即可
 - 文案内的时段描述是写死的（如「三点四十」「七点」），改时间基准后需要自行同步修改
 
+## 发帖素材与说明文档
+
+- `必看-安装说明.txt` — **面向普通用户的中文安装说明**，不假设读者懂目录结构，四步照做即可
+- `贴吧发布稿.md` — 在 GitHub 上阅读的 Markdown 版
+- `贴吧发布稿_纯文本.txt` — **复制到贴吧用这份**。已去掉全部 Markdown 标记（表格、加粗、代码块围栏），粘贴进去不会变形
+
+发行包（Release 里的 zip）按面向普通用户的方式重新组织了目录：
+
+```
+PSV-CustomWarning-十二时段版/
+  必看-安装说明.txt
+  贴吧发布稿（直接复制这份）.txt
+  1-插件/            custom_warning.suprx
+  2-文案/            custom_warning/  ← 整个文件夹拖进 ur0:tai/
+  3-还原用/          原版 suprx 与 txt
+  4-源码/            main_time.c、build.bat、exports.yml
+```
+
 ## 来源
 
 本版基于 TheOfficialFloW 的 VitaTweaks 项目 `CustomWarning` 改造，原版仅支持单文件固定文本。改造内容为时段查表与时区偏移，源码见 `src/`。
 
 编译需要 vitasdk，`src/build.bat` 为实际使用的构建命令（arm-vita-eabi-gcc → vita-elf-create → vita-make-fself）。
+*（内容由AI生成，仅供参考）*
