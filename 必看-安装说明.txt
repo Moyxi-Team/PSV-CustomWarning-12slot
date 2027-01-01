@@ -33,13 +33,10 @@
 
 做完这两步，PSV 上应该是这样：
     ur0:tai/custom_warning.suprx
-    ur0:tai/custom_warning/late.txt
-    ur0:tai/custom_warning/morning.txt
-    ur0:tai/custom_warning/noon.txt
-    ……一共 13 个 txt
+    ur0:tai/custom_warning/  （里面十来个 txt）
 
 注意：是 custom_warning 这个文件夹整个放进去，
-不是把 13 个 txt 直接倒在 tai 里面。
+不是把里面的 txt 一个个倒在 tai 目录下。
 
 第 3 步
 用 VitaShell 打开 ur0:tai/config.txt，找到 [main] 这一段，
@@ -65,13 +62,11 @@
 2. 你没重启。开机文案只在开机那一刻读一次。
 
 
-════ 想改文案 ════
+════ 想自己改里面的话 ════
 
-直接改 ur0:tai/custom_warning/ 里的 txt，改完重启。
-每套 7 行左右，别加太多，行太多显示不全。
+改 ur0:tai/custom_warning/ 里的 txt，改完重启，每套七行左右，别加太多。
 
-重要：这些 txt 是 UTF-16 LE 编码。用记事本改完另存的时候，
-"编码"那一栏必须选 Unicode，选 UTF-8 就会变乱码。
+用记事本改完另存的时候，"编码"那一栏必须选 Unicode，选 UTF-8 会变乱码。
 
 
 ════ 想彻底还原 ════
@@ -99,8 +94,7 @@
 读不到时间  兜底一套
 
 
-════ 来源 ════
+════ 出处 ════
 
-基于 TheOfficialFloW 的 VitaTweaks / CustomWarning 改的。
-会编译的看"4-源码"，装了 vitasdk 跑 build.bat 就行。
+基于原版 CustomWarning 插件改的，原作者 TheOfficialFloW。
 项目主页：https://github.com/Moyxi-Team/PSV-CustomWarning-12slot
